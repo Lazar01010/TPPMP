@@ -11,11 +11,15 @@ integerNumber = 5
 print("3. integerNumber = \(String(describing: integerNumber))")
 
 // 4. Додати до integerNumber те ж значення (compound-оператор; ++/-- у Swift 3+ прибрано)
-integerNumber? += integerNumber!
+if let value = integerNumber {
+    integerNumber? += value
+}
 print("4. integerNumber = \(integerNumber!)")        // 10
 
 // 5. Змінити знак на протилежний (unary minus)
-integerNumber = -integerNumber!
+if let value = integerNumber {
+    integerNumber? += value
+}
 print("5. integerNumber = \(integerNumber!)")        // -10
 
 // 6. Присвоїти decimalNumber значення integerNumber (потрібне явне перетворення типу)
